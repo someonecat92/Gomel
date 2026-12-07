@@ -1,6 +1,6 @@
-# 🚀 Gomel Programming Language (v1.2.0)
+# 🚀 Gomel Programming Language
 
-![Version](https://img.shields.io/badge/version-1.2.0-blue)
+![Version](https://img.shields.io/badge/version-1.3.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 
