@@ -32,6 +32,7 @@ number main() {
     printf("Hello, World from Gomel!\n");
     return 0;
 }
+```
 
 4. Скомпирилуйте в cmd:
 
